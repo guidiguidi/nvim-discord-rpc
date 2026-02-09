@@ -1,0 +1,4 @@
+go-daemon/nvim-discord-rpc
+*.log
+.DS_Store
+
