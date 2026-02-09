@@ -4,3 +4,5 @@ go-daemon/nvim-discord-rpc
 
 discord.lua
 go-daemon/nvim-discord-rpc
+.DS_Store
+**/.DS_Store
